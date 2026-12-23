@@ -1888,3 +1888,29 @@ a, button, summary {
     transform: none;
   }
 }
+
+/* A short route from the adult samples to the two adult books. */
+.sample-next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 24px 0 40px;
+  padding: clamp(18px, 3vw, 32px);
+  border-radius: 12px;
+  background: var(--surface-fresh);
+  border: 1px solid var(--line-strong);
+}
+.sample-next h2 {
+  font: 700 clamp(1.6rem, 4vw, 2.15rem)/1.1 var(--font-display);
+  margin-bottom: 8px;
+}
+.sample-next p:last-child { margin: 0; max-width: 55ch; }
+.sample-next-links { display: grid; gap: 10px; text-align: center; }
+.sample-next-links a:last-child {
+  color: var(--sky);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}

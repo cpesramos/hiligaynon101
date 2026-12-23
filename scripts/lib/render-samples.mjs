@@ -20,6 +20,17 @@ export function renderSamplesPage({ site, words, phrases }) {
       <p class="eyebrow">Sample practice</p><h1 class="samples-title">A little Hiligaynon, every day.</h1>
       <p class="samples-intro">Website practice examples with English meanings. These are not scans of book pages. Pronunciation recordings are not available yet. Ask a Hiligaynon-speaking family member or friend to practise with you; wording can vary by speaker and place.</p>
       <div class="sample-group"><h2>Adult beginner phrases</h2><div class="phrase-grid">${phrases.map(renderPhraseCard).join("")}</div></div>
+      <aside class="sample-next" aria-label="Books for adult learners">
+        <div>
+          <p class="eyebrow">For adult learners</p>
+          <h2>Keep the conversation going</h2>
+          <p>Practise both sides of everyday conversations about family, food and travel.</p>
+        </div>
+        <div class="sample-next-links">
+          <a class="button" href="/books/practical-conversations/">Explore Book 2</a>
+          <a href="/books/beginner-journey/">New to Hiligaynon? Start with Book 1</a>
+        </div>
+      </aside>
       <div class="sample-group" id="words"><h2>Kids first words</h2><div class="words-grid">${words.map(renderWordCard).join("")}</div></div>
       <a class="button secondary" href="/#books">Find a book for more practice</a>
     </div></section></main>${renderFooter(site)}
